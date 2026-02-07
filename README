@@ -1,0 +1,26 @@
+# 📧 Email Spam Detection using Machine Learning
+
+A simple and practical **Email Spam Detection** project built using **Python**, **Scikit-learn**, and **Streamlit**.  
+The model classifies an email as **Spam** or **Not Spam** using Natural Language Processing (NLP).
+
+---
+
+## 🚀 Features
+- Trains a machine learning model on email text data
+- Uses **TF-IDF Vectorization**
+- Implements **Multinomial Naive Bayes**
+- Saves and loads the trained model using `pickle`
+- Interactive **Streamlit web app** for predictions
+
+---
+
+## 🧠 Tech Stack
+- Python
+- Pandas
+- Scikit-learn
+- Streamlit
+- Pickle
+
+---
+
+## 📂 Project Structure
